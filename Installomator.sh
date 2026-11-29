@@ -4642,7 +4642,7 @@ displaylinkmanager)
     downloadURL="https://www.synaptics.com$(curl -sfL "https://www.synaptics.com${productPage}" | grep -o '/sites/default/files/exe_files/[^"]*\.pkg' | head -1)"
     expectedTeamID="73YQY62QM3"
     ;;
-    displaynote)
+displaynote)
     name="displaynote"
     type="pkg"
     packageID="com.displaynote.DisplayNoteApp"
