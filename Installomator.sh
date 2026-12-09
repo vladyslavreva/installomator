@@ -11349,6 +11349,13 @@ selfcontrol)
     appNewVersion=$(curl -fs https://update.selfcontrolapp.com/feeds/selfcontrol | xpath '//rss/channel/item[last()]/enclosure/@sparkle:shortVersionString' 2>/dev/null | tr " " "\n" | sort | tail -1 | cut -d '"' -f 2)
     expectedTeamID="EG6ZYP3AQH"
     ;;
+semplivatiles)
+    name="Tiles"
+    type="dmg"
+    downloadURL="https://updates.sempliva.com/tiles/Tiles-latest.dmg"
+    appNewVersion=$(curl -fsL "https://updates.sempliva.com/tiles/updates.xml" | xmllint --xpath 'string(//item[1]/enclosure/@*[local-name()="shortVersionString"])' - 2>/dev/null)
+    expectedTeamID="2CLM6AE45H"
+    ;;
 sequelace)
     name="Sequel Ace"
     type="zip"
